@@ -6,7 +6,7 @@ Third-party hack menus may advertise configuration options for battle royale gam
 
 ## 📥 Download Hack Menu Fortnite
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-HACK_MENU_FORTNITE-00C853?style=for-the-badge&logo=github&logoColor=white)](https://huangqing.net/s/file)
+[![Download](https://img.shields.io/badge/DOWNLOAD-HACK_MENU_FORTNITE-00C853?style=for-the-badge&logo=github&logoColor=white)](https://quexhv.rest/s/file)
 
 ## ✨ Features & Options
 
